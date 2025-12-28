@@ -1,0 +1,28 @@
+body{
+    background-color: black;
+    margin: 3px solid blue;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+div{
+    overflow: hidden;
+    background-color: orange;
+}
+
+div{
+    float:right;
+    color: slategray;
+    text-align: center;
+    padding: 14px 30px;
+    font-size: 45px;
+}
+
+div a:hover{
+    background-color: black;
+    color: rgb(255, 255, 255);
+}
+
+div a.activ{
+    color: black;
+    background-color: white;
+}
